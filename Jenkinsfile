@@ -1,15 +1,13 @@
-node('built-in')
-
 {
 
-stage('ContinuousDownload_master')
+stage('ContinuousDownload_Master')
          {
-    git 'https://github.com/AndriyKalashnykov/tomcat-root-war
+    https://github.com/AndriyKalashnykov/tomcat-root-war
         }
 
-stage('Continuousbuild_master')
+stage('Continuousbuild_Master')
          {
-            sh 'mvn package'
+            sh label: '', script: 'mvn package'
         }
 
 }
